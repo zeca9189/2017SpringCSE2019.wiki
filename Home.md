@@ -1,1 +1,3 @@
-Welcome to the 2017SpringCSE2019 wiki!
+2016106681
+
+소프트웨어 엔지니어링을 공부중
